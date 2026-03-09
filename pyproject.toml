@@ -1,0 +1,54 @@
+[project]
+name = "sphinxcontrib-rustdoc-postprocess"
+dynamic = ["version"]
+description = "sphinxcontrib namespace wrapper for sphinx-rustdoc-postprocess."
+readme = "README.md"
+authors = [
+    { name = "Rohit Goswami", email = "rgoswami@ieee.org" }
+]
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["sphinx", "rustdoc", "rst", "markdown", "pandoc", "sphinxcontrib-rust"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Sphinx",
+    "Framework :: Sphinx :: Extension",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Documentation",
+    "Topic :: Documentation :: Sphinx",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = ["sphinx-rustdoc-postprocess"]
+
+[project.urls]
+Homepage = "https://github.com/HaoZeke/sphinxcontrib-rustdoc-postprocess"
+Repository = "https://github.com/HaoZeke/sphinxcontrib-rustdoc-postprocess"
+Issues = "https://github.com/HaoZeke/sphinxcontrib-rustdoc-postprocess/issues"
+
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.build.hooks.vcs]
+version-file = "src/sphinxcontrib/rustdoc_postprocess/_version.py"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+exclude = ["src/sphinxcontrib/rustdoc_postprocess/_version.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

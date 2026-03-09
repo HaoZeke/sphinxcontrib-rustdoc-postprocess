@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Generated version file
+src/sphinxcontrib/rustdoc_postprocess/_version.py
+
+# Pixi
+.pixi/
+*.pixi
+
+# Ruff
+.ruff_cache/
+
+# Claude
+CLAUDE.md
+.claude/
