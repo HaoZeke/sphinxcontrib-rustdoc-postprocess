@@ -38,6 +38,9 @@ build-backend = "hatchling.build"
 [tool.hatch.version]
 source = "vcs"
 
+[tool.hatch.build.targets.wheel]
+packages = ["src/sphinxcontrib"]
+
 [tool.hatch.build.hooks.vcs]
 version-file = "src/sphinxcontrib/rustdoc_postprocess/_version.py"
 
